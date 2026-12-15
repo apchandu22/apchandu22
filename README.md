@@ -31,12 +31,34 @@ Software QA Engineer with **3 years 8 months of experience (as of December 2026)
 ### Ramxora Pvt Ltd — QA Engineer, Manual & Automation Testing
 *Bengaluru | October 2026 – Present*
 
-- Analyze requirements and design test scenarios, test cases and RTMs.
-- Execute functional, regression and end-to-end testing across web and mobile applications.
-- Develop and maintain UI automation scripts using Playwright TypeScript and Selenium Java.
-- Validate REST APIs using Postman and backend data using SQL.
-- Execute JMeter load tests in non-GUI mode and analyze HTML reports.
-- Validate AI-powered features, investigate failures using DevTools, report defects and verify fixes.
+- Analyze business requirements, user stories and acceptance criteria; prepare test scenarios, detailed test cases and requirement traceability matrices (RTM).
+- Execute functional, regression, smoke, sanity, integration and end-to-end testing across web and mobile applications in Agile sprints.
+- Develop and maintain UI automation scripts using Playwright with TypeScript and Selenium WebDriver with Java, TestNG, Maven and Page Object Model (POM).
+- Perform REST API testing using Postman, validating HTTP methods, payloads, status codes, authentication and authorization; verify backend data using SQL.
+- Design and execute Apache JMeter load tests using thread groups, ramp-up and virtual users; execute in non-GUI mode and analyze HTML reports, response times, throughput and error rates.
+- Validate AI assistants, AI search, AI daily briefings and generated responses for accuracy, relevance and consistency.
+- Perform cross-browser, cross-device and mobile testing; investigate console errors, network requests and API failures using Chrome DevTools.
+- Report defects in Jira and ClickUp with reproducible steps, severity and evidence; collaborate with developers, retest fixes and perform regression before release.
+- Prepare daily QA status updates and periodic test summary reports covering execution, defects and open risks.
+
+#### Shubhakara Pooja Mart — E-commerce Web Application
+- Validate end-to-end customer journeys: product listings, search, filters, product details, cart, checkout, orders and order history.
+- Test email OTP authentication, session handling and user profile management.
+- Validate AI shopping assistant, AI cart, AI SEO, analytics, marketing and content management workflows.
+- Test authentication, order and profile APIs using Postman and validate backend data.
+- Build and execute JMeter load tests covering OTP login and order APIs; generate non-GUI HTML reports and analyze performance metrics.
+
+#### RpresentX — AI-powered HRMS (Web & Mobile)
+- Validate attendance, check-in/check-out, attendance corrections, approvals, leave management and employee profiles.
+- Test branch and department configuration and subscription plan restrictions.
+- Validate AI Search, AI Assistant and AI Daily Briefing for response accuracy and relevance.
+- Verify API responses, session management, web/mobile consistency and data synchronization.
+
+#### AntiAgentX — AI-powered SaaS Application
+- Analyze requirements and design pages to prepare module-wise test scenarios and detailed test cases.
+- Validate registration, sign-in and authentication using valid, invalid and boundary inputs.
+- Perform mandatory-field, format, negative and field-level validation, including error messages.
+- Report defects, retest fixes and execute regression testing.
 
 ### Indium Software — Software Test Engineer (Uber Client)
 *Hyderabad | October 2022 – March 2026 | 3 years 5 months*
