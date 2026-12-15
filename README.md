@@ -39,11 +39,28 @@ Software QA Engineer with **3 years 8 months of experience (as of December 2026)
 - Validate AI-powered features, investigate failures using DevTools, report defects and verify fixes.
 
 ### Indium Software — Software Test Engineer (Uber Client)
-*Hyderabad | October 2022 – March 2026*
+*Hyderabad | October 2022 – March 2026 | 3 years 5 months*
 
-- Tested Uber Eats and Uber Rider on iOS and Android across multiple release cycles.
-- Executed functional, regression, smoke, integration and end-to-end testing on real and cloud devices.
-- Investigated failures through application logs and debugging tools; reported defects and verified fixes.
+- Performed manual testing of enterprise-scale Uber Eats and Uber Rider mobile applications on Android and iOS across multiple release cycles.
+- Executed functional, regression, smoke, integration and end-to-end testing for new features, existing functionality and defect fixes.
+- Validated cross-platform and cross-device compatibility across device models, screen sizes and OS versions using real devices and Kobiton cloud devices.
+- Investigated application failures using Linux commands, application logs, Kibana, Chronicle, Investigation Workbench, UEM, WOK, Bliss and Studio.
+- Documented defects with reproducible steps, screenshots and logs; collaborated with engineering and product teams to isolate issues and verify fixes.
+- Performed release regression and validation before sign-off.
+
+#### Uber Rider — Ride-Hailing Mobile Application
+- Validated registration, login, pickup/drop-off selection, ride options, fare estimates, booking and driver matching.
+- Tested live trip tracking, payments, promo codes, receipts, ratings, ride history and account settings.
+- Verified UI behavior, location services, network conditions and application performance across Android and iOS.
+- Investigated failures and supported new feature validation, regression and fix verification.
+
+#### Uber Eats — Food Delivery Mobile Application
+- Validated restaurant and dish search, menu browsing, item customization, cart, checkout and payment workflows.
+- Tested order placement, live order tracking, delivery status, promotions, notifications and order history.
+- Executed functional, regression and smoke testing across builds and releases on Android and iOS.
+- Reported defects with supporting evidence and verified fixes before release.
+
+**Recognition:** Received two performance awards for outstanding contributions to the Uber Eats and Uber Rider projects.
 
 ## Professional Projects
 
