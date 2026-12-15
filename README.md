@@ -1,98 +1,82 @@
-# 👋 Hi, I'm A P Chandan
+# Hi, I'm A P Chandan 👋
 
-<p align="center"><strong>Software Test Engineer | Manual & Automation Testing | Selenium Java | API Testing | SQL</strong></p>
+**Software QA Engineer | Manual & Automation Testing | Playwright TypeScript | Selenium Java | API & Performance Testing**
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/apchandan22/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:apchandu22@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/apchandan22/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:apchandu22@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
----
+## About Me
 
-## 👨‍💻 About Me
+Software QA Engineer with **3 years 8 months of experience (as of December 2026)** across web, mobile, API and AI-powered applications. Based in Bengaluru, India. Hands-on with Playwright (TypeScript), Selenium WebDriver (Java), Postman, Apache JMeter, SQL and Chrome DevTools. Experienced in end-to-end quality assurance, Agile/Scrum, SDLC, STLC and defect management.
 
-Software Test Engineer with **3+ years of experience** in Manual and Automation Testing across web, mobile and API-based applications.
+## Technical Skills
 
-Experienced in STLC, test case design, functional testing, regression testing, integration testing, defect management, API validation, and release validation.
-
-Hands-on with Selenium WebDriver, Java, TestNG, Maven, Page Object Model (POM), REST Assured, Postman, SQL, Git, GitHub, Jenkins, and CI/CD.
-
-## 🛠️ Core Skills
-
-| Area | Technologies / Practices |
+| Area | Technologies and practices |
 |---|---|
-| Manual Testing | Functional, Regression, Smoke, Sanity, Integration, System, E2E, Exploratory |
-| Automation | Selenium WebDriver, Java, TestNG, Maven, POM, XPath, CSS, Explicit Waits |
-| API Testing | Postman, REST Assured, REST API, JSON, Status Codes, Headers, Authentication, Chaining |
-| Database | SQL, MySQL, Data Validation |
-| Test Management | JIRA, Zephyr, Test Cases, RTM, Defect Lifecycle |
-| Mobile | Android, iOS, Functional, UI, Usability, Regression |
-| CI / Version Control | Git, GitHub, GitHub Actions, Jenkins, CI/CD |
-| QA Methodology | Agile / Scrum, SDLC, STLC |
-| AI for QA | GenAI-assisted test scenarios, test cases, test data and defect analysis |
+| Manual Testing | Functional, regression, smoke, sanity, integration, system, UAT, UI, E2E, exploratory, negative, cross-browser and cross-device testing |
+| Automation Testing | Playwright, TypeScript, Selenium WebDriver, Java, TestNG, Maven, POM, XPath, CSS selectors |
+| API Testing | Postman, REST APIs, JSON, HTTP methods, authentication, authorization, request/response validation |
+| Performance Testing | Apache JMeter, load and stress testing, thread groups, ramp-up, virtual users, non-GUI execution, HTML reports, response time, throughput, error rate |
+| Database Testing | SQL, CRUD, joins, backend data validation |
+| Mobile Testing | Android, iOS, Kobiton, device compatibility |
+| AI Testing | AI assistants, chatbots, prompt validation, LLM features, AI-generated response validation |
+| QA Management | Jira, Zephyr, ClickUp, test scenarios, test cases, RTM, BRD, acceptance criteria, Agile/Scrum |
+| Debugging | Chrome DevTools, Linux commands, application log analysis, Kibana |
+| Version Control & CI/CD | Git, GitHub, Jenkins |
 
----
+## Professional Experience
 
-## ⭐ Featured QA Projects
+### Ramxora Pvt Ltd — QA Engineer, Manual & Automation Testing
+*Bengaluru | October 2026 – Present*
 
-### 🤖 Selenium Java Automation
-Production-style e-commerce UI automation framework using Selenium WebDriver, Java, TestNG, Maven, Page Object Model, explicit waits, assertions, screenshots, Extent Reports and GitHub Actions.
+- Analyze requirements and design test scenarios, test cases and RTMs.
+- Execute functional, regression and end-to-end testing across web and mobile applications.
+- Develop and maintain UI automation scripts using Playwright TypeScript and Selenium Java.
+- Validate REST APIs using Postman and backend data using SQL.
+- Execute JMeter load tests in non-GUI mode and analyze HTML reports.
+- Validate AI-powered features, investigate failures using DevTools, report defects and verify fixes.
 
-**Repository:** [selenium-java-automation](https://github.com/apchandu22/selenium-java-automation)
+### Indium Software — Software Test Engineer (Uber Client)
+*Hyderabad | October 2022 – March 2026*
 
-### 🧪 Manual Testing Portfolio
-Manual QA portfolio covering test planning, test scenarios, test cases, RTM, regression testing, defect reporting, API testing and execution evidence.
+- Tested Uber Eats and Uber Rider on iOS and Android across multiple release cycles.
+- Executed functional, regression, smoke, integration and end-to-end testing on real and cloud devices.
+- Investigated failures through application logs and debugging tools; reported defects and verified fixes.
 
-**Repository:** [manual-testing-project](https://github.com/apchandu22/manual-testing-project)
+## Professional Projects
 
-### 🧠 GenAI for QA
-Practical examples of using GenAI to support test scenario generation, test case design, test data creation, defect analysis and QA review.
+| Project | QA coverage |
+|---|---|
+| Shubhakara Pooja Mart | E-commerce journeys, OTP authentication, cart, checkout, orders, AI shopping assistant, AI SEO, marketing, API and JMeter load testing |
+| RpresentX | AI-powered HRMS, attendance, leave, employee management, subscription restrictions, AI Search, AI Assistant, AI Daily Briefing and web/mobile consistency |
+| AntiAgentX | AI-powered SaaS, requirements analysis, registration, authentication, boundary and field-level validation |
+| Uber Rider | Ride booking, fare estimates, live trip tracking, payments, ratings, ride history and cross-device testing |
+| Uber Eats | Restaurant search, ordering, checkout, payments, delivery tracking, promotions and mobile regression testing |
 
-**Repository:** [genai-qa-testing](https://github.com/apchandu22/genai-qa-testing)
+## Featured GitHub Portfolio
 
-### 🔗 API Testing
-API testing examples covering CRUD operations, JSON validation, status codes, headers, authentication, chaining and response validation.
+These repositories showcase QA practice and portfolio work, separate from proprietary employer projects.
 
-**Repository:** [API Testing](https://github.com/apchandu22/manual-testing-project/tree/main/10-API-Testing)
+- [Selenium Java Automation](https://github.com/apchandu22/selenium-java-automation) — Selenium WebDriver, Java, TestNG, Maven, POM and automation reporting.
+- [Manual Testing Portfolio](https://github.com/apchandu22/manual-testing-project) — Test planning, test cases, RTM, defect reporting and execution evidence.
+- [API Testing](https://github.com/apchandu22/manual-testing-project/tree/main/10-API-Testing) — CRUD operations, JSON validation, authentication and response validation.
+- [GenAI for QA](https://github.com/apchandu22/genai-qa-testing) — GenAI-assisted test design, test data creation and defect analysis.
 
----
+## Achievements
 
-## 🎯 What I Bring to a QA Team
+- Performance award for outstanding contribution to the Uber Eats project at Indium Software.
+- Performance award for outstanding contribution to the Uber Rider project at Indium Software.
 
-- Strong functional and regression testing fundamentals
-- Web and mobile application testing experience
-- Selenium Java automation and POM
-- API testing with Postman and REST Assured
-- SQL-based data validation
-- Defect investigation and clear bug reporting
-- Agile / Scrum experience
-- CI/CD and Git-based automation workflows
-- GenAI-assisted QA workflows
+## Education
 
-## 🔄 QA Lifecycle
+**Bachelor of Engineering (B.E.)** — UBDT College of Engineering, Davanagere, VTU | 2015–2019
 
-```text
-Requirements
-     ↓
-Test Planning
-     ↓
-Test Design
-     ↓
-Manual / Automation Execution
-     ↓
-Defect Reporting
-     ↓
-Retesting
-     ↓
-Regression
-     ↓
-Release Validation
-```
+## Connect With Me
 
-## 📫 Open to Opportunities
+- [LinkedIn](https://www.linkedin.com/in/apchandan22/)
+- [GitHub](https://github.com/apchandu22)
+- [Email](mailto:apchandu22@gmail.com)
 
-**Software Test Engineer | QA Engineer | Manual Testing | Automation Testing | Selenium Java | API Testing**
-
-Available for full-time QA opportunities and suitable freelance / contract testing projects.
-
-<p align="center"><strong>Thanks for visiting my profile!</strong></p>
+*Interested in QA engineering, automation testing, API testing, performance testing and continuous learning.*
